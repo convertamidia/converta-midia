@@ -1,0 +1,7 @@
+{
+  "name": "Converta Mídia",
+  "description": "Plataforma de anúncios em LED móvel e gestão de motoristas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
